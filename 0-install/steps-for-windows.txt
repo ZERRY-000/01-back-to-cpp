@@ -1,0 +1,31 @@
+MinGW-w64 (Lightweight, just the compiler)
+Step 1: Download
+
+Go to winlibs.com
+Scroll down and download the latest GCC release (.zip file for Win64)
+
+
+
+Step 2: Extract
+
+Extract the zip file
+Move the extracted folder (e.g. mingw64) to C:\mingw64
+
+
+
+Step 3: Set PATH
+
+Press Windows Key + S → search "Environment Variables"
+Click "Edit the system environment variables"
+Click "Environment Variables" button
+Under System variables, find and click "Path" → click "Edit"
+Click "New" → type C:\mingw64\bin
+Click OK on all windows
+
+
+
+Step 4: Verify
+
+Open Command Prompt (Win + R → type cmd)
+Type: gcc --version
+You should see the GCC version printed
